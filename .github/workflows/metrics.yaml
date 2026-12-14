@@ -18,7 +18,7 @@ jobs:
           filename: metrics/metrics.left.svg
 
           # Options
-          user: xilrv
+          user: xirle
           template: classic
           base: header, activity, community
           config_timezone: Asia/Tokyo
@@ -36,7 +36,7 @@ jobs:
           plugin_languages_recent_days: 120
           plugin_languages_recent_load: 1000
           plugin_languages_sections: recently-used # most-used
-          commits_authoring: xilrv
+          commits_authoring: xirle
           config_order: base.header, base.activity+community, isocalendar, followup, languages
 
       - name: right profile 
@@ -46,7 +46,7 @@ jobs:
           filename: metrics/metrics.right.svg
 
           # Options
-          user: xilrv
+          user: xirle
           template: classic
           base: ""
           config_padding: 0, 0
