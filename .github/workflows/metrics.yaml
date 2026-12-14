@@ -30,7 +30,7 @@ jobs:
           plugin_languages_analysis_timeout: 40
           plugin_languages_analysis_timeout_repositories: 10
           plugin_languages_colors: github
-          plugin_languages_ignored: html, css, 4D, q, makefile, m4, batchfile, jupyter notebook, tex, shell, renderscript, apex, b4x
+          plugin_languages_ignored: html, css, 4D, q, makefile, m4, batchfile, jupyter notebook, tex, shell, renderscript, apex, b4x, c#, typescript
           # plugin_languages_indepth: yes
           plugin_languages_limit: 8
           plugin_languages_recent_days: 120
